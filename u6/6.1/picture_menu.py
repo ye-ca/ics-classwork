@@ -10,13 +10,13 @@ def main():
 
     if choice == 1:
         butterfly()
+        butterfly()
     elif choice == 2:
         elephant()
     elif choice == 3:
         teddybear()
     elif choice == 4:
         snake()
-        pass
     else:
         print("Sorry, that wasn't one of the choices.")
 
